@@ -2,6 +2,10 @@
 
 # Laravel Go Scanner Guard Apache
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-apache?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-apache/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-apache/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-apache/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-scanner-guard-apache?style=flat-square)](LICENSE.md)
+
 Apache denylist sink for [laravel-go-scanner-guard](https://github.com/jeffersongoncalves/laravel-go-scanner-guard). Writes every banned IP and `IPBlocklist` entry as an Apache `Require not ip` line, so banned scanners are rejected by Apache before they reach the app.
 
 ```apache
